@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multi-Section Webpage</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #222;
+      padding: 15px;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      margin-right: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 40px;
+    }
+
+    #home {
+      background: #f4f4f4;
+    }
+
+    #about {
+      background: #e0f7fa;
+    }
+
+    #services {
+      background: #fce4ec;
+    }
+
+    #contact {
+      background: #ede7f6;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 600px;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h1>Welcome</h1>
+    <p>
+      This is a simple multi-section webpage built with pure HTML and CSS.
+      Scroll or use the navigation menu to jump between sections.
+    </p>
+  </section>
+
+  <section id="about">
+    <h1>About Us</h1>
+    <p>
+      We create clean, responsive websites using modern web standards.
+      This layout is perfect for portfolios, landing pages, or small sites.
+    </p>
+  </section>
+
+  <section id="services">
+    <h1>Services</h1>
+    <p>
+      • Web Design<br>
+      • Front-End Development<br>
+      • UI/UX Improvements
+    </p>
+  </section>
+
+  <section id="contact">
+    <h1>Contact</h1>
+    <p>
+      Email: example@email.com<br>
+      Phone: +123 456 7890
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Your Website</p>
+  </footer>
+
+</body>
+</html>
